@@ -40,4 +40,55 @@
             android:layout_height="wrap_content"
             android:hint="Currency (e.g. USD or ZWG)"
             android:inputType="textCapCharacters"
-            android:layout_marginBottom
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/etCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Category (e.g. Phones, Cars, Property)"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/etLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Location (e.g. Harare / Damofalls)"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/etPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone / WhatsApp (e.g. 077...)"
+            android:inputType="phone"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Description / Condition"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:gravity="top"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnPublishAd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PUBLISH AD" />
+
+        <ProgressBar
+            android:id="@+id/progressPublish"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>
