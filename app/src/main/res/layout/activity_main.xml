@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.coordinatorlayout.widget.CoordinatorLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#F5F7FA">
@@ -57,78 +56,4 @@
                 <Button
                     android:id="@+id/btnCatAll"
                     android:layout_width="wrap_content"
-                    android:layout_height="38dp"
-                    android:layout_marginEnd="6dp"
-                    android:text="All"
-                    android:textAllCaps="false" />
-
-                <Button
-                    android:id="@+id/btnCatPhones"
-                    android:layout_width="wrap_content"
-                    android:layout_height="38dp"
-                    android:layout_marginEnd="6dp"
-                    android:text="Phones"
-                    android:textAllCaps="false" />
-
-                <Button
-                    android:id="@+id/btnCatCars"
-                    android:layout_width="wrap_content"
-                    android:layout_height="38dp"
-                    android:layout_marginEnd="6dp"
-                    android:text="Cars"
-                    android:textAllCaps="false" />
-
-                <Button
-                    android:id="@+id/btnCatProperty"
-                    android:layout_width="wrap_content"
-                    android:layout_height="38dp"
-                    android:layout_marginEnd="6dp"
-                    android:text="Property"
-                    android:textAllCaps="false" />
-
-                <Button
-                    android:id="@+id/btnCatFashion"
-                    android:layout_width="wrap_content"
-                    android:layout_height="38dp"
-                    android:layout_marginEnd="6dp"
-                    android:text="Fashion"
-                    android:textAllCaps="false" />
-
-                <Button
-                    android:id="@+id/btnCatElectronics"
-                    android:layout_width="wrap_content"
-                    android:layout_height="38dp"
-                    android:text="Electronics"
-                    android:textAllCaps="false" />
-            </LinearLayout>
-        </HorizontalScrollView>
-
-        <TextView
-            android:id="@+id/tvEmptyState"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:gravity="center"
-            android:padding="24dp"
-            android:text="No ads yet. Tap + to publish your first ad!"
-            android:textColor="#555555"
-            android:textSize="15sp"
-            android:visibility="gone" />
-
-        <androidx.recyclerview.widget.RecyclerView
-            android:id="@+id/rvAds"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:clipToPadding="false"
-            android:padding="10dp" />
-    </LinearLayout>
-
-    <com.google.android.material.floatingactionbutton.FloatingActionButton
-        android:id="@+id/fabAddAd"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="bottom|end"
-        android:layout_margin="18dp"
-        android:contentDescription="Publish Ad"
-        app:srcCompat="@android:drawable/ic_input_add" />
-
-</androidx.coordinatorlayout.widget.CoordinatorLayout>
+                    android:layout_height="38
