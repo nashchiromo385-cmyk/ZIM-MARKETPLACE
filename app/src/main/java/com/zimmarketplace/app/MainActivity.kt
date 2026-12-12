@@ -48,28 +48,36 @@ class MainActivity : AppCompatActivity() {
             override fun afterTextChanged(s: Editable?) {}
         })
 
-        val adsRef = FirebaseDatabase.getInstance().getReference("marketplace_ads")
-        adsRef.addValueEventListener(object : ValueEventListener {
-            override fun onDataChange(snapshot: DataSnapshot) {
-                allAds.clear()
-                for (child in snapshot.children) {
-                    val item = child.getValue(AdListing::class.java)
-                    if (item != null) {
-                        allAds.add(item)
+        try {
+            val adsRef = FirebaseDatabase.getInstance().getReference("marketplace_ads")
+            adsRef.addValueEventListener(object : ValueEventListener {
+                override fun onDataChange(snapshot: DataSnapshot) {
+                    allAds.clear()
+                    for (child in snapshot.children) {
+                        val item = child.getValue(AdListing::class.java)
+                        if (item != null) {
+                            allAds.add(item)
+                        }
                     }
+                    allAds.sortByDescending { it.createdAt }
+                    filterAds(etSearch.text?.toString().orEmpty())
                 }
-                allAds.sortByDescending { it.createdAt }
-                filterAds(etSearch.text?.toString().orEmpty())
-            }
 
-            override fun onCancelled(error: DatabaseError) {
-                Toast.makeText(
-                    this@MainActivity,
-                    "Database error: ${error.message}",
-                    Toast.LENGTH_SHORT
-                ).show()
-            }
-        })
+                override fun onCancelled(error: DatabaseError) {
+                    Toast.makeText(
+                        this@MainActivity,
+                        "Database error: ${error.message}",
+                        Toast.LENGTH_SHORT
+                    ).show()
+                }
+            })
+        } catch (e: Exception) {
+            Toast.makeText(
+                this,
+                "Firebase init error: ${e.message}",
+                Toast.LENGTH_LONG
+            ).show()
+        }
     }
 
     private fun filterAds(query: String) {
