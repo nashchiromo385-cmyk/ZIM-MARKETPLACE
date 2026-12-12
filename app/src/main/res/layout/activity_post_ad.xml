@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fillViewport="true"
@@ -13,68 +14,68 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
             android:text="Publish Ad - Zim Marketplace"
             android:textSize="22sp"
-            android:textStyle="bold"
-            android:layout_marginBottom="16dp" />
+            android:textStyle="bold" />
 
         <EditText
             android:id="@+id/etTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
             android:hint="Title (e.g. Toyota Aqua / iPhone 13)"
-            android:inputType="textCapSentences"
-            android:layout_marginBottom="10dp" />
+            android:inputType="textCapSentences" />
 
         <EditText
             android:id="@+id/etPrice"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
             android:hint="Price (e.g. 150)"
-            android:inputType="numberDecimal"
-            android:layout_marginBottom="10dp" />
+            android:inputType="numberDecimal" />
 
         <EditText
             android:id="@+id/etCurrency"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
             android:hint="Currency (e.g. USD or ZWG)"
-            android:inputType="textCapCharacters"
-            android:layout_marginBottom="10dp" />
+            android:inputType="textCapCharacters" />
 
         <EditText
             android:id="@+id/etCategory"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
             android:hint="Category (e.g. Electronics, Cars, Property)"
-            android:inputType="textCapWords"
-            android:layout_marginBottom="10dp" />
+            android:inputType="textCapWords" />
 
         <EditText
             android:id="@+id/etLocation"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
             android:hint="Location (e.g. Harare / Bulawayo)"
-            android:inputType="textCapWords"
-            android:layout_marginBottom="10dp" />
+            android:inputType="textCapWords" />
 
         <EditText
             android:id="@+id/etPhone"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
             android:hint="Phone / WhatsApp (e.g. 077...)"
-            android:inputType="phone"
-            android:layout_marginBottom="10dp" />
+            android:inputType="phone" />
 
         <EditText
             android:id="@+id/etDescription"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:gravity="top"
             android:hint="Description / Condition"
             android:inputType="textMultiLine"
-            android:minLines="3"
-            android:gravity="top"
-            android:layout_marginBottom="16dp" />
+            android:minLines="3" />
 
         <Button
             android:id="@+id/btnPublishAd"
@@ -89,6 +90,5 @@
             android:layout_gravity="center_horizontal"
             android:layout_marginTop="12dp"
             android:visibility="gone" />
-
     </LinearLayout>
 </ScrollView>
