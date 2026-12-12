@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zim_blue_dark">#0D47A1</color>
+    <color name="zim_blue_primary">#1565C0</color>
+    <color name="zim_blue_light">#E3F2FD</color>
+    <color name="zim_white">#FFFFFF</color>
+    <color name="zim_text_dark">#111827</color>
+    <color name="zim_text_muted">#4B5563</color>
+    <color name="zim_border">#D1D5DB</color>
+</resources>
