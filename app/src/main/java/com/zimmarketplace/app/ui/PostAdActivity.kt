@@ -29,7 +29,7 @@ class PostAdActivity : AppCompatActivity() {
             val sellerPhone = etSellerPhone.text.toString().trim()
             val description = etDescription.text.toString().trim()
 
-            if (title.isEmpty()  price.isEmpty()  sellerPhone.isEmpty() || description.isEmpty()) {
+            if (title.isEmpty() || price.isEmpty() || sellerPhone.isEmpty() || description.isEmpty()) {
                 Toast.makeText(this, "Please fill all fields", Toast.LENGTH_SHORT).show()
                 return@setOnClickListener
             }
