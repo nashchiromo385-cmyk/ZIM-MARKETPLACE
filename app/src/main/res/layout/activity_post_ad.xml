@@ -2,7 +2,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/zim_white"
+    android:fillViewport="true"
     android:padding="16dp">
 
     <LinearLayout
@@ -10,50 +10,22 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Publish Ad - Zim Marketplace"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
         <EditText
             android:id="@+id/etTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Product / Ad Title"
+            android:hint="Title (e.g. Samsung Galaxy A55)"
             android:inputType="textCapSentences"
-            android:padding="12dp" />
+            android:layout_marginBottom="10dp" />
 
         <EditText
             android:id="@+id/etPrice"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            android:hint="Price (e.g. $25 or $120)"
-            android:inputType="text"
-            android:padding="12dp" />
-
-        <EditText
-            android:id="@+id/etSellerPhone"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            android:hint="WhatsApp Number (e.g. 263771234567)"
-            android:inputType="phone"
-            android:padding="12dp" />
-
-        <EditText
-            android:id="@+id/etDescription"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            android:gravity="top"
-            android:hint="Description &amp; Location"
-            android:inputType="textMultiLine"
-            android:minLines="3"
-            android:padding="12dp" />
-
-        <Button
-            android:id="@+id/btnPublishAd"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:backgroundTint="@color/zim_blue_primary"
-            android:text="Publish Ad"
-            android:textColor="@color/zim_white" />
-    </LinearLayout>
-</ScrollView>
