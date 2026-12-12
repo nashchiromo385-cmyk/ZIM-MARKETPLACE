@@ -14,7 +14,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Publish Ad - Zim Marketplace"
-            android:textSize="20sp"
+            android:textSize="22sp"
             android:textStyle="bold"
             android:layout_marginBottom="16dp" />
 
@@ -22,7 +22,7 @@
             android:id="@+id/etTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Title (e.g. Samsung Galaxy A55)"
+            android:hint="Title (e.g. Toyota Aqua / iPhone 13)"
             android:inputType="textCapSentences"
             android:layout_marginBottom="10dp" />
 
@@ -30,7 +30,7 @@
             android:id="@+id/etPrice"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Price (e.g. 250)"
+            android:hint="Price (e.g. 150)"
             android:inputType="numberDecimal"
             android:layout_marginBottom="10dp" />
 
@@ -46,7 +46,7 @@
             android:id="@+id/etCategory"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Category (e.g. Phones, Cars, Property)"
+            android:hint="Category (e.g. Electronics, Cars, Property)"
             android:inputType="textCapWords"
             android:layout_marginBottom="10dp" />
 
@@ -54,7 +54,7 @@
             android:id="@+id/etLocation"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Location (e.g. Harare / Damofalls)"
+            android:hint="Location (e.g. Harare / Bulawayo)"
             android:inputType="textCapWords"
             android:layout_marginBottom="10dp" />
 
